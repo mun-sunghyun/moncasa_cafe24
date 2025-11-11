@@ -1,0 +1,730 @@
+<!--@layout(/layout/basic/layout.html)-->
+<!--@css(/css/taste.css)-->
+
+            <section id="taste" class="section_p mt-xl-5">
+                <div class="taste_bg w-100 d-flex position-relative justify-content-center align-items-center">
+                    <div class="container_1650 position-absolute top-50 mx-xl-auto mx-2 start-0 end-0">
+                        <div class="swiper-button-prev position-absolute start-0 d-block"></div>
+                        <div class="swiper-button-next position-absolute end-0 d-block"></div>
+                    </div>
+                    
+                    <div class="container_1650 position-relative swiper-container overflow-hidden
+                    d-flex flex-column justify-content-center taste_box">
+                        <div class="top_fixed_box">
+                            <div class="slide_top d-flex justify-content-between align-items-center">
+                                <h2 class="section_title text-start mt-3  px-4 px-sm-5 px-xl-0">
+                                    내 취향에 꼭 맞는 가구 찾기
+                                </h2>
+                                <div class="d-none d-lg-block d-flex align-items-center">
+                                    <a href="" class="d-flex align-items-center gap-2">
+                                        <p class="text_md line_h text-end">
+                                            안녕하세요, 고객님! MONCASA의 <br>
+                                            가구 추천을 담당하는 CASA봇입니다
+                                        </p>
+                                        <img src="https://mun-sunghyun.github.io/moncasa_signature_webapp/img/taste_icon.png" alt="CASA봇" class="taste_icon">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="progress-fixed-wrapper container_1450 d-flex align-items-center position-absolute">
+                            <div class="swiper-scrollbar flex-grow-1 h-1 position-unset"></div>
+                            <div class="swiper-pagination position-unset w-auto text-end"></div>
+                        </div>
+
+                        <div class="swiper-wrapper" id="select-list">
+                            <!-- Slide 1 -->
+                            <div class="swiper-slide px-4 px-sm-5 px-xl-0">
+                                <div class="px-100">
+                                    <p class="text_sm soft_text text-start fw-500 text_ps">
+                                        고객님의 취향의 가구를 인기순으로 추천해드릴게요.
+                                    </p>
+                                    <strong class="section_subtitle text-start fw-700">
+                                        <span class="q_num me-2 me-mb-3 mainColor-text">Q1</span>
+                                    어떤 가구를 찾으시나요?
+                                    </strong>
+                                    <div class="pt-xl-3 mt-xl-5 d-flex justify-content-center">
+                                        <ul class="options pt-4 pt-md-5 mt-5 d-flex gap-2 gap-sm-3 gap-xl-5 flex-wrap justify-content-center w-100 overflow-hidden" data-name="1">
+                                            <li>
+                                                <button type="button" class="option-btn bg-white cursor-pointer
+                                                text-center min_h min_w" data-value="테이블">
+                                                    테이블
+                                                </button>
+                                            </li>
+                                            <li>
+                                                <button type="button" class="option-btn bg-white cursor-pointer
+                                                text-center min_h min_w" data-value="조명">
+                                                    조명
+                                                </button>
+                                            </li>
+                                            <li>
+                                                <button type="button" class="option-btn bg-white cursor-pointer
+                                                text-center min_h min_w" data-value="소파">
+                                                    소파
+                                                </button>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>                            
+                            <!-- Slide 2 -->
+                            <div class="swiper-slide px-4 px-sm-5 px-xl-0">
+                                <div class="px-100">
+                                    <p class="text_sm soft_text text-start fw-500 text_ps">
+                                        고객님의 취향의 가구를 인기순으로 추천해드릴게요.
+                                    </p>
+                                    <strong class="section_subtitle text-start fw-700">
+                                        <span class="q_num me-2 me-mb-3 mainColor-text">Q2</span>
+                                    가구를 사용하는 인원수를 골라주세요!
+                                    </strong>
+                                    <div class="pt-xl-3 mt-xl-5 d-flex justify-content-center">
+                                        <ul class="options pt-4 pt-md-5 mt-5 d-flex gap-2 gap-sm-3 gap-xl-5 flex-wrap justify-content-center w-100 overflow-hidden" data-name="2">
+                                            <li>
+                                                <button type="button" class="option-btn bg-white cursor-pointer
+                                                text-center min_h min_w" data-value="S">
+                                                    S
+                                                </button>
+                                            </li>
+                                            <li>
+                                                <button type="button" class="option-btn bg-white cursor-pointer
+                                                text-center min_h min_w" data-value="M">
+                                                    M
+                                                </button>
+                                            </li>
+                                            <li>
+                                                <button type="button" class="option-btn bg-white cursor-pointer
+                                                text-center min_h min_w" data-value="L">
+                                                    L
+                                                </button>
+                                            </li>                                                                                        
+                                            <li>
+                                                <button type="button" class="option-btn bg-white cursor-pointer
+                                                text-center min_h min_w" data-value="1인용">
+                                                    1인용
+                                                </button>
+                                            </li>
+                                            <li>
+                                                <button type="button" class="option-btn bg-white cursor-pointer
+                                                text-center min_h min_w" data-value="2인용">
+                                                    2인용
+                                                </button>
+                                            </li>
+                                            <li>
+                                                <button type="button" class="option-btn bg-white cursor-pointer
+                                                text-center min_h min_w" data-value="3인용">
+                                                    3인용
+                                                </button>
+                                            </li>
+                                            <li>
+                                                <button type="button" class="option-btn bg-white cursor-pointer
+                                                text-center min_h min_w" data-value="4인용이상">
+                                                    4인용이상
+                                                </button>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Slide 3 -->
+                            <div class="swiper-slide px-4 px-sm-5 px-xl-0">
+                                <div class="px-100">
+                                    <p class="text_sm soft_text text-start fw-500 text_ps">
+                                        고객님의 취향의 가구를 인기순으로 추천해드릴게요.
+                                    </p>
+                                    <strong class="section_subtitle text-start fw-700">
+                                        <span class="q_num me-2 me-mb-3 mainColor-text">Q3</span>
+                                        소재를 선택해주세요!
+                                    </strong>
+                                    <div class="pt-xl-3 mt-xl-5 d-flex justify-content-center">
+                                        <ul class="options pt-4 pt-md-5 mt-5 d-flex gap-2 gap-sm-3 gap-xl-5 flex-wrap justify-content-center w-100 overflow-hidden" data-name="3">
+                                            <li>
+                                                <button type="button" class="option-btn bg-white cursor-pointer
+                                                text-center min_h min_w" data-value="메탈">
+                                                    메탈
+                                                </button>
+                                            </li>
+                                            <li>
+                                                <button type="button" class="option-btn bg-white cursor-pointer
+                                                text-center min_h min_w" data-value="우드">
+                                                    우드
+                                                </button>
+                                            </li>
+                                            <li>
+                                                <button type="button" class="option-btn bg-white cursor-pointer
+                                                text-center min_h min_w" data-value="기타">
+                                                    기타
+                                                </button>
+                                            </li>                                                                                        
+                                            <li>
+                                                <button type="button" class="option-btn bg-white cursor-pointer
+                                                text-center min_h min_w" data-value="가죽">
+                                                    가죽
+                                                </button>
+                                            </li>
+                                            <li>
+                                                <button type="button" class="option-btn bg-white cursor-pointer
+                                                text-center min_h min_w" data-value="패브릭">
+                                                    패브릭
+                                                </button>
+                                            </li>
+                                            <li>
+                                                <button type="button" class="option-btn bg-white cursor-pointer
+                                                text-center min_h min_w" data-value="친환경소재">
+                                                    친환경소재
+                                                </button>
+                                            </li>
+                                            <li>
+                                                <button type="button" class="option-btn bg-white cursor-pointer
+                                                text-center min_h min_w" data-value="방수">
+                                                    방수
+                                                </button>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Slide 4 -->
+                            <div class="swiper-slide  px-4 px-sm-5 px-xl-0">
+                                <div class="px-100">
+                                    <p class="text_sm soft_text text-start fw-500 text_ps">
+                                        고객님의 취향의 가구를 인기순으로 추천해드릴게요.
+                                    </p>
+                                    <strong class="section_subtitle text-start fw-700">
+                                        <span class="q_num me-2 me-mb-3 mainColor-text">Q4</span>
+                                            컬러를 선택해주세요!
+                                    </strong>
+                                    <div class="pt-xl-3 mt-xl-5 d-flex justify-content-center">
+                                        <ul class="options pt-4 pt-md-5 mt-5 d-flex gap-2 gap-sm-3 gap-xl-5 flex-wrap justify-content-center w-100 overflow-hidden" data-name="4">
+                                            <li>
+                                                <button type="button" class="option-btn bg-white cursor-pointer
+                                                text-center min_h min_w" data-value="메탈릭">
+                                                    메탈릭
+                                                </button>
+                                            </li>
+                                            <li>
+                                                <button type="button" class="option-btn bg-white cursor-pointer
+                                                text-center min_h min_w" data-value="라이트">
+                                                    라이트
+                                                </button>
+                                            </li>                                            
+                                            <li>
+                                                <button type="button" class="option-btn bg-white cursor-pointer
+                                                text-center min_h min_w" data-value="다크">
+                                                    다크
+                                                </button>
+                                            </li>
+                                            <li>
+                                                <button type="button" class="option-btn bg-white cursor-pointer
+                                                text-center min_h min_w" data-value="컬러풀">
+                                                    컬러풀
+                                                </button>
+                                            </li>                                            
+                                            <li>
+                                                <button type="button" class="option-btn bg-white cursor-pointer
+                                                text-center min_h min_w" data-value="비비드">
+                                                    비비드
+                                                </button>
+                                            </li>
+                                            <li>
+                                                <button type="button" class="option-btn bg-white cursor-pointer
+                                                text-center min_h min_w" data-value="파스텔">
+                                                    파스텔
+                                                </button>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Slide 5 -->
+                            <div class="swiper-slide  px-4 px-sm-5 px-xl-0">
+                                <div class="px-100">
+                                    <p class="text_sm soft_text text-start fw-500 text_ps">
+                                        고객님의 취향의 가구를 인기순으로 추천해드릴게요.
+                                    </p>
+                                    <strong class="section_subtitle text-start fw-700">
+                                        <span class="q_num me-2 me-mb-3 mainColor-text">Q5</span>
+                                        형태를 선택해주세요!
+                                    </strong>
+                                    <div class="pt-xl-3 mt-xl-5 d-flex justify-content-center">
+                                        <ul class="options pt-4 pt-md-5 mt-5 d-flex gap-2 gap-sm-3 gap-xl-5 flex-wrap justify-content-center w-100 overflow-hidden" data-name="5">
+                                            <li>
+                                                <button type="button" class="option-btn bg-white cursor-pointer
+                                                text-center min_h min_w" data-value="원형">
+                                                    원형
+                                                </button>
+                                            </li>
+                                            <li>
+                                                <button type="button" class="option-btn bg-white cursor-pointer
+                                                text-center min_h min_w" data-value="사각">
+                                                    사각
+                                                </button>
+                                            </li>
+                                            <li>
+                                                <button type="button" class="option-btn bg-white cursor-pointer
+                                                text-center min_h min_w" data-value="더블">
+                                                    더블
+                                                </button>
+                                            </li>
+                                            <li>
+                                                <button type="button" class="option-btn bg-white cursor-pointer
+                                                text-center min_h min_w" data-value="테이블조명">
+                                                    테이블조명
+                                                </button>
+                                            </li>
+                                            <li>
+                                                <button type="button" class="option-btn bg-white cursor-pointer
+                                                text-center min_h min_w" data-value="스탠드조명">
+                                                    스탠드조명
+                                                </button>
+                                            </li>
+                                            <li>
+                                                <button type="button" class="option-btn bg-white cursor-pointer
+                                                text-center min_h min_w" data-value="천장조명">
+                                                    천장조명
+                                                </button>
+                                            </li>                                                                                                                                                                                                                            
+                                            <li>
+                                                <button type="button" class="option-btn bg-white cursor-pointer
+                                                text-center min_h min_w" data-value="일체형">
+                                                    일체형
+                                                </button>
+                                            </li>
+                                            <li>
+                                                <button type="button" class="option-btn bg-white cursor-pointer
+                                                text-center min_h min_w" data-value="모듈형">
+                                                    모듈형
+                                                </button>
+                                            </li>
+                                            <li>
+                                                <button type="button" class="option-btn bg-white cursor-pointer
+                                                text-center min_h min_w" data-value="리클라이너">
+                                                    리클라이너
+                                                </button>
+                                            </li>
+                                            <li>
+                                                <button type="button" class="option-btn bg-white cursor-pointer
+                                                text-center min_h min_w" data-value="코너형">
+                                                    코너형
+                                                </button>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Slide 6 -->
+                            <div class="swiper-slide  px-4 px-sm-5 px-xl-0">
+                                <div class="px-100">
+                                    <p class="text_sm soft_text text-start fw-500 text_ps">
+                                        고객님의 취향의 가구를 인기순으로 추천해드릴게요.
+                                    </p>
+                                    <strong class="section_subtitle text-start fw-700">
+                                        <span class="q_num me-2 me-mb-3 mainColor-text">Q6</span>
+                                        가격대를 선택해주세요!
+                                    </strong>
+                                    <div class="pt-xl-3 mt-xl-5 d-flex justify-content-center">
+                                        <ul class="options pt-4 pt-md-5 mt-5 d-flex gap-2 gap-sm-3 gap-xl-5 flex-wrap justify-content-center w-100 overflow-hidden" data-name="6">
+                                            <li>
+                                                <button type="button" class="option-btn bg-white cursor-pointer
+                                                text-center min_h min_w" data-value="~30만원">
+                                                    ~30만원
+                                                </button>
+                                            </li>
+                                            <li>
+                                                <button type="button" class="option-btn bg-white cursor-pointer
+                                                text-center min_h min_w" data-value="30~50만원">
+                                                    30~50만원
+                                                </button>
+                                            </li>                                            
+                                            <li>
+                                                <button type="button" class="option-btn bg-white cursor-pointer
+                                                text-center min_h min_w" data-value="~50만원">
+                                                    ~50만원
+                                                </button>
+                                            </li>
+                                            <li>
+                                                <button type="button" class="option-btn bg-white cursor-pointer
+                                                text-center min_h min_w" data-value="50~100만원">
+                                                    50~100만원
+                                                </button>
+                                            </li>
+                                            <li>
+                                                <button type="button" class="option-btn bg-white cursor-pointer
+                                                text-center min_h min_w" data-value="100만원~">
+                                                    100만원~
+                                                </button>
+                                            </li>                                            
+                                            <li>
+                                                <button type="button" class="option-btn bg-white cursor-pointer
+                                                text-center min_h min_w" data-value="100~300만원">
+                                                    100~300만원
+                                                </button>
+                                            </li>
+                                            <li>
+                                                <button type="button" class="option-btn bg-white cursor-pointer
+                                                text-center min_h min_w" data-value="300만원~">
+                                                    300만원~
+                                                </button>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="d-flex justify-content-center align-content-center out_btn">
+                                        <button class="taste_btn restart-btn text_md fw-500">
+                                            <svg class="arrow_ico" width="50" height="28" viewBox="0 0 50 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M14.0675 0L16.4318 2.35308L6.40076 12.3362H50V15.6641H6.40107L16.4318 25.6469L14.0675 28L-2.38419e-06 14L14.0675 0Z" fill="currentColor"/>
+                                            </svg>
+                                            처음으로 가기
+                                        </button>
+                                        <p class="bar">|</p>
+                                        <!--<button class="taste_btn result-btn disabled mainColor-text text_md fw-500">
+                                            결과보러가기
+                                            <svg class="arrow_ico" width="50" height="28" viewBox="0 0 50 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M35.9325 0L33.5682 2.35308L43.5992 12.3362H0V15.6641H43.5989L33.5682 25.6469L35.9325 28L50 14L35.9325 0Z" fill="currentColor"/>
+                                            </svg>
+                                        </button>
+                                        -->
+                                        <a href="#" id="searchLink" onclick="handleLinkClick(event)" 
+                                            class="taste_btn result-btn disabled mainColor-text text_md fw-500">
+                                            결과보러가기
+                                            <svg class="arrow_ico" width="50" height="28" viewBox="0 0 50 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M35.9325 0L33.5682 2.35308L43.5992 12.3362H0V15.6641H43.5989L33.5682 25.6469L35.9325 28L50 14L35.9325 0Z" fill="currentColor"/>
+                                            </svg>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>   
+                    </div>
+                </div>
+            </section>
+            <script>
+                (function initTasteSwiper(){
+                    if(typeof Swiper ==="undefined"){
+                        console.log("⏳ Swiper 로딩 대기중...");
+                        setTimeout(initTasteSwiper, 500);
+                        return;
+                    }
+
+                    const tasteContainer = document.querySelector("#taste .swiper-container");
+                    if(!tasteContainer){
+                        console.log("❌ #taste .swiper-container 요소를 찾을 수 없습니다.");
+                        return;
+                    }
+
+                    const existingSwiper = tasteContainer.swiper;
+                    if(existingSwiper){
+                        console.log("✅ Swiper가 이미 초기화되었습니다.");
+                        setupTasteEvents(tasteContainer.swiper);
+                        return;
+                    }
+
+                    //const taste_swiper = new Swiper("#taste .swiper-container", {
+                    const swiperEl = existingSwiper ? existingSwiper : new Swiper("#taste .swiper-container", {
+                        slidesPerView: 1,
+                        spaceBetween: 0,
+                        navigation: {
+                            nextEl: "#taste .swiper-button-next",
+                            prevEl: "#taste .swiper-button-prev"
+                        },
+                        scrollbar: {
+                            el: "#taste .swiper-scrollbar",
+                            hide: false
+                        },
+                        pagination: {
+                            el: "#taste .swiper-pagination",
+                            type: "fraction"
+                        },
+                        on: {
+                            slideChange: function () {
+                                const nextBtn = document.querySelector("#taste .swiper-button-next");
+                                const prevBtn = document.querySelector("#taste .swiper-button-prev");
+                                const resultBtn = document.querySelector("#taste .result-btn");
+
+                                // 첫 슬라이드 → prev 숨김
+                                if (this.isBeginning) {
+                                    prevBtn.style.opacity = "0";
+                                    prevBtn.style.pointerEvents = "none";
+                                } else {
+                                    prevBtn.style.opacity = "1";
+                                    prevBtn.style.pointerEvents = "auto";
+                                }
+
+                                // 마지막 슬라이드 → next 숨김
+                                if (this.isEnd) {
+                                    nextBtn.style.opacity = "0";
+                                    nextBtn.style.pointerEvents = "none";
+                                } else {
+                                    nextBtn.style.opacity = "1";
+                                    nextBtn.style.pointerEvents = "auto";
+                                }
+
+                                // 🔹 마지막 슬라이드가 아닐 때는 결과 버튼 무조건 비활성화
+                                //if (!this.isEnd) {
+                                    //resultBtn.disabled = true;
+                                    resultBtn.classList.add("disabled");
+                                    resultBtn.classList.remove("active");
+                                //}
+                            },
+                        },
+                    });
+                    // 이벤트 중복 방지: 이미 연결되어 있으면 다시 안 붙임
+                    if (!tasteContainer.dataset.eventsAttached) {
+                        setupTasteEvents(swiperEl);
+                        tasteContainer.dataset.eventsAttached = "true"; // 한번만 실행되도록 표시
+                    }
+
+                    function setupTasteEvents(swiperEl) {
+                    //document.addEventListener("DOMContentLoaded", () => {
+                        console.log("🎯 버튼 이벤트 연결 중...");
+                        //const swiperEl = document.querySelector("#taste .swiper-container").swiper;
+
+                        const nextBtn = document.querySelector("#taste .swiper-button-next");
+                        const prevBtn = document.querySelector("#taste .swiper-button-prev");
+
+                        prevBtn.style.opacity = swiperEl.isBeginning ? "0" : "1";
+                        prevBtn.style.pointerEvents = swiperEl.isBeginning ? "none" : "auto";
+                        nextBtn.style.opacity = swiperEl.isEnd ? "0" : "1";
+                        nextBtn.style.pointerEvents = swiperEl.isEnd ? "none" : "auto";
+
+                        const resultBtn = document.querySelector("#taste .result-btn");
+                        const restartBtn = document.querySelector("#taste .restart-btn");
+
+                        let firstSelection = null;
+
+                        // option 버튼 클릭 시 다음 슬라이드 이동 or 결과버튼 활성화
+                        document.querySelectorAll("#taste .option-btn").forEach((btn) => {
+                            btn.addEventListener("click", () => {
+
+                                /*
+                                const currentIndex = swiperEl.activeIndex;
+                                console.log("🖱 옵션 클릭됨:", currentIndex);
+
+                                // 마지막 슬라이드일 경우
+                                if (currentIndex === swiperEl.slides.length - 1) {
+                                    resultBtn.disabled = false;
+                                    resultBtn.classList.add("active");
+                                } else {
+                                    swiperEl.slideNext();
+                                }
+                                */    
+                                const currentIndex = swiperEl.activeIndex;
+                                console.log("🖱 옵션 클릭됨:", currentIndex);
+
+                                const selectedValue = btn.dataset.value;
+                                console.log("선택된 값: ",selectedValue);
+
+                                const secondSlideStrong = document.querySelector('#taste .swiper-slide:nth-child(2) .section_subtitle');
+
+                                if(currentIndex === 0){
+                                    const slide2 = swiperEl.slides[1];
+                                    const slide2Buttons = slide2.querySelectorAll(".option-btn");
+
+                                    firstSelection = selectedValue; //첫번째 선택된값 저장
+
+                                    slide2Buttons.forEach(b => {
+                                        const text = b.textContent.trim();
+
+                                        if(["테이블","조명"].includes(selectedValue)){
+                                            if(["S","M","L"].includes(text)){
+                                                b.style.display = "";
+                                                secondSlideStrong.innerHTML = `<span class="q_num me-2 me-mb-3 mainColor-text">Q2</span>가구의 크기를 골라주세요.`;
+                                            }else{
+                                                b.closest('li').style.display = "none";
+                                            }
+                                        }else if(selectedValue === "소파"){
+                                            if (["1인용", "2인용", "3인용", "4인용이상"].includes(text)) {
+                                                b.style.display = "";
+                                            } else {
+                                                b.closest('li').style.display = "none";
+                                            }
+                                        }
+                                    })
+                                }else if(currentIndex === 1){
+                                    const slide3 = swiperEl.slides[2];
+                                    const slide3Buttons = slide3.querySelectorAll(".option-btn");
+
+                                    slide3Buttons.forEach(b => {
+                                        const text = b.textContent.trim();
+
+                                        if(["S","M","L"].includes(selectedValue)){
+                                            if(["메탈","우드","기타"].includes(text)){
+                                                b.style.display = "";
+                                            }else{
+                                                b.closest('li').style.display = "none";
+                                            }
+                                        }else if(["1인용", "2인용", "3인용", "4인용이상"].includes(selectedValue)){
+                                            if (["가죽", "패브릭", "친환경소재", "방수"].includes(text)) {
+                                                b.style.display = "";
+                                            } else {
+                                                b.closest('li').style.display = "none";
+                                            }
+                                        }
+                                    })
+                                }else if(currentIndex === 2){
+                                    const slide4 = swiperEl.slides[3];
+                                    const slide4Buttons = slide4.querySelectorAll(".option-btn");
+
+                                    slide4Buttons.forEach(b => {
+                                        const text = b.textContent.trim();
+
+                                        if((["메탈","우드","기타"].includes(selectedValue))&&firstSelection === "테이블"){
+                                            if(["메탈릭","라이트","다크"].includes(text)){
+                                                b.style.display = "";
+                                            }else{
+                                                b.closest('li').style.display = "none";
+                                            }
+                                        }else if((["메탈","우드","기타"].includes(selectedValue))&&firstSelection === "조명"){
+                                            if (["메탈릭", "라이트", "다크", "컬러풀"].includes(text)) {
+                                                b.style.display = "";
+                                            } else {
+                                                b.closest('li').style.display = "none";
+                                            }
+                                        }else if((["가죽","패브릭","친환경소재","방수"].includes(selectedValue))&&firstSelection === "소파"){
+                                            if (["다크", "비비드", "파스텔", "라이트"].includes(text)) {
+                                                b.style.display = "";
+                                            } else {
+                                                b.closest('li').style.display = "none";
+                                            }
+                                        }
+                                    })
+                                }else if(currentIndex === 3){
+                                    const slide5 = swiperEl.slides[4];
+                                    const slide5Buttons = slide5.querySelectorAll(".option-btn");
+
+                                    slide5Buttons.forEach(b => {
+                                        const text = b.textContent.trim();
+
+                                        if((["메탈릭","라이트","다크"].includes(selectedValue))&&firstSelection === "테이블"){
+                                            if(["원형","사각","더블"].includes(text)){
+                                                b.style.display = "";
+                                            }else{
+                                                b.closest('li').style.display = "none";
+                                            }
+                                        }else if((["메탈릭", "라이트", "다크", "컬러풀"].includes(selectedValue))&&firstSelection === "조명"){
+                                            if (["테이블조명", "스탠드조명", "천장조명"].includes(text)) {
+                                                b.style.display = "";
+                                            } else {
+                                                b.closest('li').style.display = "none";
+                                            }
+                                        }else if((["다크", "비비드", "파스텔", "라이트"].includes(selectedValue))&&firstSelection === "소파"){
+                                            if (["일체형", "모듈형", "리클라이너", "코너형"].includes(text)) {
+                                                b.style.display = "";
+                                            } else {
+                                                b.closest('li').style.display = "none";
+                                            }
+                                        }
+                                    })
+                                }else if(currentIndex === 4){
+                                    const slide6 = swiperEl.slides[5];
+                                    const slide6Buttons = slide6.querySelectorAll(".option-btn");
+
+                                    slide6Buttons.forEach(b => {
+                                        const text = b.textContent.trim();
+
+                                        if((["원형","사각","더블"].includes(selectedValue))&&firstSelection === "테이블"){
+                                            if(["~30만원","30~50만원","50~100만원","100만원~"].includes(text)){
+                                                b.style.display = "";
+                                            }else{
+                                                b.closest('li').style.display = "none";
+                                            }
+                                        }else if((["테이블조명", "스탠드조명", "천장조명"].includes(selectedValue))&&firstSelection === "조명"){
+                                            if (["~30만원","30~50만원","50~100만원","100만원~"].includes(text)) {
+                                                b.style.display = "";
+                                            } else {
+                                                b.closest('li').style.display = "none";
+                                            }
+                                        }else if((["일체형", "모듈형", "리클라이너", "코너형"].includes(selectedValue))&&firstSelection === "소파"){
+                                            if (["~50만원", "50~100만원", "100~300만원", "300만원~"].includes(text)) {
+                                                b.style.display = "";
+                                            } else {
+                                                b.closest('li').style.display = "none";
+                                            }
+                                        }
+                                    })
+                                }
+
+
+                                if (currentIndex === swiperEl.slides.length - 1) {
+                                    //resultBtn.disabled = false;
+                                    resultBtn.classList.remove("disabled");
+                                    resultBtn.classList.add("active");
+                                } else {
+                                    swiperEl.slideNext(); // 다음 슬라이드로 이동
+                                }
+                            });
+                            
+                           //btn.removeEventListener("click", handleOptionClick);
+                           //btn.addEventListener("click",handleOptionClick);
+                        });
+                        /*
+                        function handleOptionClick() {
+                            const currentIndex = swiperEl.activeIndex;
+                            console.log("🖱 옵션 클릭됨:", currentIndex);
+
+                            if (currentIndex === swiperEl.slides.length - 1) {
+                                resultBtn.disabled = false;
+                                resultBtn.classList.add("active");
+                            } else {
+                                swiperEl.slideNext(); // 다음 슬라이드로 이동
+                            }
+                        }
+                        */
+                        // 🔁 처음으로 가기 버튼 클릭 시 첫 슬라이드로 이동
+                        restartBtn.addEventListener("click", () => {
+                            swiperEl.slideTo(0, 500);
+                            resultBtn.disabled = true;
+                            resultBtn.classList.remove("active");
+                        });
+                    };
+
+                    document.querySelectorAll("#taste .option-btn").forEach((btn) => {
+                        btn.addEventListener("click", () => {
+                            const parent = btn.closest('ul'); // 같은 그룹 찾기
+                            const siblings = parent.querySelectorAll('.option-btn');
+
+                            siblings.forEach(b => b.classList.remove('active'));
+
+                            btn.classList.add('active');
+                        });
+                    });
+                })();
+            </script>
+            <script>
+                const buttons = document.querySelectorAll('#select-list button');
+
+                const ul = document.getElementById('select-list');
+
+                const selectedButtons = {};
+
+                function handleLinkClick(e){
+                    e.preventDefault();//기본이동막기
+
+                    const ulCount = ul.querySelectorAll('ul').length;
+
+                    if(Object.keys(selectedButtons).length === ulCount){
+                        
+                        const combinedValue = Object.values(selectedButtons).join(',');
+
+                        const link = document.querySelector('#select-list #searchLink');
+                        link.href = `http://moncasa.cafe24.com/product/search.html?keyword=${combinedValue}`;
+
+                        window.location.href = link.href;
+                    }
+                }
+
+                buttons.forEach(button =>{
+                    button.addEventListener('click',() =>{
+                        const ul = button.closest('ul');
+                        const key = ul.getAttribute('data-name');
+                        const value = button.getAttribute('data-value');
+
+                        selectedButtons[key] = value;
+                        
+                        //handleLinkClick();
+                    })
+                })
+            </script>
+<!--#ez="1/1"-->            
